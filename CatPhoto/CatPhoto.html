@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatPhoto</title>
+</head>
+<body>
+    <section>
+        <h2>Cat Photos</h2>
+        <p>Everyone loves <a href="catimg.jpeg">cute cats!</a></p>
+        <p>See more <a href="catimg2.jfif">cat photos</a> in our gallery</p>
+        <img src="catimg3.webp" alt="Cat" width="350px" height="250px">
+    
+    </section>
+    <section>
+        <h2>Cat Lists</h2>
+        <ul>
+            <b>Things cats love!!</b>
+            <li>Sleep</li>
+            <li>Playing with laser point</li>
+            <li>Love & Care &#128150</li>
+        </ul>
+        <img src="catimg1.jpg" alt="CatPhoto" width="250px" height="250px">
+        <p>Cats <em>Love</em> Care!!!</p>
+        <ol>
+            <b>Top 3 things cats hate:</b>
+            <li>Thunder</li>
+            <li>Loud noises</li>
+            <li>Other Cats</li>
+        </ol>
+        <img src="catimg4.jfif" alt="CatPhoto" width="250px">
+    </section>
+    <h2>Cat Form</h2>
+    <form onsubmit="submitForm(event)" onreset="resetForm()">
+    <fieldset>
+        <legend>Is your cat an indoor or outdoor?</legend>
+        <label for="r1"><input type="radio" value="indoor">Indoor</label>
+        <label for="r2"><input type="radio" value="outdoor">Outdoor</label>
+    </fieldset>
+    <fieldset>
+        <legend>What's your cat's personality?</legend>
+        <label for="Loving"><input type="checkbox">Loving</label>
+        <label for="Lazy"><input type="checkbox">Lazy</label>
+        <label for="Energetic"><input type="checkbox">Energetic</label>
+    </fieldset>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    </form>
+</body>
+<script>
+    
+function submitForm(event) {
+    event.preventDefault();
+            alert('Thank You!');
+            event.target.reset();
+        }
+function resetForm(){
+    console.log("");
+}
+
+</script>
+</html>
